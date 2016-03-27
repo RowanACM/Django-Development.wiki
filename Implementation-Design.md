@@ -62,9 +62,17 @@ This document is to serve as a guide to properly format the code that will be wr
     /**
     * I'm documentation (Description of what function/page does).
     *  
-    * @author Your first and last name
-    * @team name of team
+    * @author Your first and last name (Don't use for documenting functions).
+    * @team name of team (Don't use for documenting functions).
     * @date date you created this document (Don't use this for documenting functions--only the page).
     * @param {Data Type} any parameters for the function explaining what they are and used for (This is for functions).
     */
     
+**When documenting a file include the following after your description:**  
+-@author is the person who wrote the code.  
+-@team is the name of the team (For us it would Web Development).
+-@date the date the file was created.  
+  
+**When documenting functions include the following after your descriptions:**  
+-@param {Data Type} and parameters for the function explaining what they are and used for.  
+-@return use this only if you are returning a data type from a function. Simply explain what you are returning.
