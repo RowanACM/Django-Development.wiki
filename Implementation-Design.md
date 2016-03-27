@@ -51,8 +51,9 @@ This document is to serve as a guide to properly format the code that will be wr
     }  
 
 -A new line should be entered after each semicolon.
--When commenting in JavaScript use // for single line comments. Use /* */ For multi-line comments. Use /** **/ For documentation. For example:  
-    //I'm just on one line.  
+-When commenting in JavaScript use \/\/ for single line comments. Use \/\* \*\/ For multi-line comments. Use \/\*\* \*\*\/ For documentation. For example:  
+
+    \//I'm just on one line.  
     
     /*I'm on two lines
     * see?  
