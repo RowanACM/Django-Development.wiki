@@ -16,6 +16,13 @@ This document is to serve as a guide to properly format the code that will be wr
     numOne = 1
     num_two = 2
 
+-When commenting in Python use # for single line comments and triple double quotes ("""Comment here""") for multi-line comments and documentation. For example:  
+
+    #I'm a single line comment.  
+    """
+    I am a multi-line comment.  
+    """
+
 ### HTML Formatting:
 -All tags should be inline and proceeded after one another. The only exceptions to this are p tags, span tags, short div tags, a tags, input tags, and button tags. The best advice is to use your discretion when determining whether to keep HTML tags in line or to put a new line between them. For example: 
  
