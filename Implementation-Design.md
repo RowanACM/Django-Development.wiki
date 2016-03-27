@@ -33,6 +33,37 @@ This document is to serve as a guide to properly format the code that will be wr
         </div>
     </div>
 
+-When commenting HTML use <!-- I'm a comment -->
+
 ### JavaScript Formatting:
 -Naming conventions for JavaScript variables should be the same as for Python above.  
--functions should also follow the same naming conventions as Python. Also, squiggly brackets should st
+-functions should also follow the same naming conventions as Python. Also, squiggly brackets should start right after the closing parentheses or on the next line. With the closing parentheses following after on a new line. For example:  
+    
+    function myFunction(){  
+        var num = 1;
+    }
+    
+    //Or
+    
+    function myFunction()  
+    {
+        var num = 1;
+    }  
+
+-A new line should be entered after each semicolon.
+-When commenting in JavaScript use // for single line comments. Use /* */ For multi-line comments. Use /** **/ For documentation. For example:  
+    //I'm just on one line.  
+    
+    /*I'm on two lines
+    * see?  
+    */  
+     
+    /**
+    * I'm documentation (Description of what function/page does).
+    *  
+    * @author Your first and last name
+    * @team name of team
+    * @date date you created this document (Don't use this for documenting functions--only the page).
+    * @param {Data Type} any parameters for the function explaining what they are and used for (This is for functions).
+    */
+    
