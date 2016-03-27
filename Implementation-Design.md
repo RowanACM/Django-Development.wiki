@@ -17,7 +17,7 @@ This document is to serve as a guide to properly format the code that will be wr
     num_two = 2`
 
 ### HTML Formatting:
--All tags should be inline and proceeded after one another. The only exceptions to this are "<p>, <span>, short <div>, <a>, <input>, and <button>". The best advice is to use your discretion when determining whether to keep HTML tags in line or to put a new line between them. For example: 
+-All tags should be inline and proceeded after one another. The only exceptions to this are "<p>", <span>, short <div>, <a>, <input>, and <button>". The best advice is to use your discretion when determining whether to keep HTML tags in line or to put a new line between them. For example: 
  
     `<p>This can be one line because it is short</p>
     <div>
