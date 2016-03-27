@@ -21,7 +21,8 @@ This document is to serve as a guide to properly format the code that will be wr
  
     <p>This can be one line because it is short</p>
     <div>
-    I am going to make this multiple lines because this is going to be very long and will probably put multiple other     HTML tags in this div tag.
+    I am going to make this multiple lines because this is going to be very long and will probably put multiple other
+    HTML tags in this div tag.
     </div>  
 
 -*Another tip is to indent on each new line under a HTML tag. If you have multiple HTML tags under another HTML tag indent! This improves readability. For example:  
