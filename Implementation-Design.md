@@ -32,3 +32,7 @@ This document is to serve as a guide to properly format the code that will be wr
             <span></span>
         </div>
     </div>
+
+### JavaScript Formatting:
+-Naming conventions for JavaScript variables should be the same as for Python above.  
+-functions should also follow the same naming conventions as Python. Also, squiggly brackets should st
