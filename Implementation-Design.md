@@ -19,6 +19,7 @@ This document is to serve as a guide to properly format the code that will be wr
 -When commenting in Python use # for single line comments and triple double quotes ("""Comment here""") for multi-line comments and documentation. For example:  
 
     #I'm a single line comment.  
+    
     """
     I am a multi-line comment.  
     """
