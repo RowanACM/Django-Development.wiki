@@ -10,7 +10,7 @@ This document is to serve as a guide to properly format the code that will be wr
     if i == 3:
         num = 3
   
--All logical structures followed by a colon (:) should be proceeded by a new line followed by a single indentation.
+-All logical structures followed by a colon (:) should be proceeded by a new line followed by a single indentation.  
 -Variable names should start with a lowercase letter with each letter of a new word being capitol as well. Or the variables can be named where each new word is followed by an underscore (_). For example:  
 
     numOne = 1
@@ -36,7 +36,7 @@ This document is to serve as a guide to properly format the code that will be wr
 -When commenting HTML use <!-- I'm a comment -->
 
 ### JavaScript Formatting:
--Naming conventions for JavaScript variables should be the same as for Python above.  
+-Naming conventions for JavaScript variables should be the same as for Python above.    
 -functions should also follow the same naming conventions as Python. Also, squiggly brackets should start right after the closing parentheses or on the next line. With the closing parentheses following after on a new line. For example:  
     
     function myFunction(){  
@@ -50,8 +50,8 @@ This document is to serve as a guide to properly format the code that will be wr
         var num = 1;
     }  
 
--A new line should be entered after each semicolon.
--When commenting in JavaScript use \// for single line comments. Use /* */ For multi-line comments. Use /** **/ For documentation. For example:  
+-A new line should be entered after each semicolon.  
+-When commenting in JavaScript use // for single line comments. Use \/* */ For multi-line comments. Use /** **/ For documentation. For example:  
 
     //I'm just on one line.  
     
