@@ -85,7 +85,7 @@ This document is to serve as a guide to properly format the code that will be wr
     
 **When documenting a file include the following after your description:**  
 -@author is the person who wrote the code.  
--@team is the name of the team (For us it would Web Development).
+-@team is the name of the team (For us it would be Web Development).
 -@date the date the file was created.  
   
 **When documenting functions include the following after your descriptions:**  
