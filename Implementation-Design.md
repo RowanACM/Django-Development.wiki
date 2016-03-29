@@ -29,8 +29,8 @@ This document is to serve as a guide to properly format the code that will be wr
     def myFunction():
         """
         Document function parameters , return values ,what it does
-	etc.
-	"""
+        etc.
+        """
 
 ### HTML Formatting:
 -All tags should be inline and proceeded after one another. The only exceptions to this are p tags, span tags, short div tags, a tags, input tags, and button tags. The best advice is to use your discretion when determining whether to keep HTML tags in line or to put a new line between them. For example: 
