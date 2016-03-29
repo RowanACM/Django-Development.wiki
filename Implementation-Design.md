@@ -5,8 +5,8 @@ This document is to serve as a guide to properly format the code that will be wr
 ### Python (Django) Formatting:
 -All variable assignments and logical loops should be followed by a new line. For example:  
 
-    var num = 1
-    var numAgain = 2
+    num = 1
+    numAgain = 2
     if i == 3:
         num = 3
   
