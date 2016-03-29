@@ -11,10 +11,9 @@ This document is to serve as a guide to properly format the code that will be wr
         num = 3
   
 -All logical structures followed by a colon (:) should be proceeded by a new line followed by a single indentation.  
--Variable names should start with a lowercase letter with each letter of a new word being capitol as well. Or the variables can be named where each new word is followed by an underscore (_). For example:  
+-Variable names should start with a lowercase letter with each letter of a new word being capital as well:  
 
     numOne = 1
-    num_two = 2
 
 -When commenting in Python use # for single line comments and triple double quotes ("""Comment here""") for multi-line comments and documentation. For example:  
 
